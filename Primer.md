@@ -30,11 +30,13 @@ $ npm run start
 <http://worldtimeapi.org/api/timezone/etc/UTC> <http://purl.org/dc/elements/1.1/date> "2019-11-28T17:58:07.101392+00:00" .
 ```
 
-This pipeline converts a JSON result from the API at http://worldtimeapi.org/api/timezone/etc/UTC to RDF.
+This pipeline converts a JSON result from the API at http://worldtimeapi.org/api/timezone/etc/UTC to (minimal) RDF.
 
 ## Operations
 
-Barnard59 currently supports the following features & operations:
+Obviously you want to convert your own data. To do that, barnard59 provides a bunch of default features in so called operations. To understand how you can add your own steps and pipelines, consult the barnard59 [readme](https://github.com/zazuko/barnard59/blob/master/README.md).
+
+The following operators are available.
 
 ### Core
 
