@@ -108,6 +108,6 @@ pipeline_build:
 
 This would expect a N-Triples file in `target/everything.nt` and make this available for download for 1 day.
 
-And with that we close this tutorial. You can use this as a base and make more powerful and complex pipelines. If you want to automate your pipeline in GitLab you have multiple options, one of them is creating a cron-job like schedule that will execute your pipeline, see the [GitLab documentation](https://docs.gitlab.com/ce/user/project/pipelines/schedules.html) for more information.
+And with that we end this tutorial. You can use this as a base and make more powerful and complex pipelines. If you want to automate your pipeline in GitLab you have multiple options, one of them is creating a cron-job like schedule that will execute your pipeline, see the [GitLab documentation](https://docs.gitlab.com/ce/user/project/pipelines/schedules.html) for more information.
 
 
