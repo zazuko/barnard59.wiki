@@ -65,7 +65,7 @@ Now we know that our pipeline not only works on our local workstation but also i
 In a CI/CD we usually have to
 
 * Put all username & passwords in environment variables. If you committed something into your git directly, start from scratch. You DO NOT want to have anything password related in a version control system.
-* This means you might have to adjust the barnard59 pipeline to read variables from ENV-vars, see the barnard59 docs about how to do that.
+* This means you might have to adjust the barnard59 pipeline to read variables from ENV-vars, see the [barnard59 docs](https://github.com/zazuko/barnard59/blob/master/README.md#definition-via-command-line-arguments) about how to do that.
 * Create some kind of definition about a CI/CD pipeline. In GitLab this is also called pipeline and this CI/CD pipeline will execute our barnard59 pipeline.
 
 In GitLab we need a `.gitlab-ci.yml` file in the root directory of your GitLab repository. A minimal configuration for running our pipeline looks like this:
