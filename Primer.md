@@ -42,6 +42,8 @@ Technically, operations are just normal JavaScript functions which return [strea
 
 This becomes more clear by having a look at one of the packages, `barnard59-ftp`: From an FTP client library in JavaScript one would expect that we have to create an instance, maybe call connect and then read files. The barnard59 package provides a function that does all this in a single function call. However, there are existing functions that can be integrated with only little or (almost) no additional wrapping. This is for example the case for reading and writing files, where only the `fs.create*Stream`-functions are used with index arguments.
 
+While barnard59 is written in JavaScript, nothing stops you of integrating operators in other languages. `barnard59-tdb` for example is wrapping Java based tooling. You can also use existing Node.js wrappers for other libraries which can be found in package registries like [npm](https://www.npmjs.com/). In the future, we plan to support other languages as well with virtual machine based approaches like [WebAssembly](https://webassembly.org/) and/or [GraalVM](https://www.graalvm.org/)
+
 You do not have to write a full barnard59 operator if you just want to manipulate some of the data, for that you can for example use the `filter()` and `map()` functions of the `barnard59-base` package.
 
 The following operators are available.
