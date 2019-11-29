@@ -5,7 +5,9 @@ barnard59 is a modular system. The [core-library](https://github.com/zazuko/barn
 
 A properly designed pipeline can handle arbitrarily large datasets and convert them. However, some operations might break the streaming approach in a sense that they work on the complete dataset at once, which will be limited in some ways (memory most probably). One example is the [barnard59-tdb](https://github.com/zazuko/barnard59-tdb) operator, which provides a file-based SPARQL endpoint for doing more complex graph manipulations in a pipeline.
 
-barnard59 is written in JavaScript and is using the [Node.js](https://www.bfe.admin.ch/bfe/de/home/versorgung/stromversorgung/stromversorgungssicherheit.html) for execution. A typical pipeline is using some standard functionality provided by barnard59, adds some extra steps appropriate for the dataset and often some steps executing plain JavaScript code to do some more advanced manipulations on the data. This is one of the main differentiator to existing solutions we worked with and one of the reasons why barnard59 driven pipelines are very powerful.
+barnard59 is written in JavaScript and is using the [Node.js](https://nodejs.org/) for execution. A typical pipeline is using some standard functionality provided by barnard59, adds some extra steps appropriate for the dataset and often some steps executing plain JavaScript code to do some more advanced manipulations on the data. This is one of the main differentiator to existing solutions we worked with and one of the reasons why barnard59 driven pipelines are very powerful.
+
+barnard59 pipelines are described in RDF, the package `barnard59-core` provides the core functionality to interpret and execute them. Consult the [barnard59 readme](https://github.com/zazuko/barnard59/blob/master/README.md) for a more detailed description about how barnard59 works.
 
 ## Getting started
 
@@ -35,6 +37,12 @@ This pipeline converts a JSON result from the API at http://worldtimeapi.org/api
 ## Operations
 
 Obviously you want to convert your own data. To do that, barnard59 provides a bunch of default features in so called operations. To understand how you can add your own steps and pipelines, consult the barnard59 [readme](https://github.com/zazuko/barnard59/blob/master/README.md).
+
+Technically, operations are just normal JavaScript functions which return [streams](https://nodejs.org/api/stream.html) (sync or async). The special thing about the operations in barnard59 packages is the interface (named arguments) and that they are adapted to the use-case. 
+
+This becomes more clear by having a look at one of the packages, `barnard59-ftp`: From an FTP client library in JavaScript one would expect that we have to create an instance, maybe call connect and then read files. The barnard59 package provides a function that does all this in a single function call. However, there are existing functions that can be integrated with only little or (almost) no additional wrapping. This is for example the case for reading and writing files, where only the `fs.create*Stream`-functions are used with index arguments.
+
+You do not have to write a full barnard59 operator if you just want to manipulate some of the data, for that you can for example use the `filter()` and `map()` functions of the `barnard59-base` package.
 
 The following operators are available.
 
