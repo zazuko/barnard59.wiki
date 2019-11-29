@@ -34,6 +34,8 @@ $ npm run start
 
 This pipeline converts a JSON result from the API at http://worldtimeapi.org/api/timezone/etc/UTC to (minimal) RDF.
 
+If you want to automate a pipeline, continue in the [automation](automation) page and learn about running a pipeline in Docker & CI/CD.
+
 ## Operations
 
 Obviously you want to convert your own data. To do that, barnard59 provides a bunch of default features in so called operations. To understand how you can add your own steps and pipelines, consult the barnard59 [readme](https://github.com/zazuko/barnard59/blob/master/README.md).
