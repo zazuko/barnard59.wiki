@@ -36,6 +36,8 @@ This pipeline converts a JSON result from the API at http://worldtimeapi.org/api
 
 If you want to automate a pipeline, continue in the [automation](automation) page and learn about running a pipeline in Docker & CI/CD.
 
+For a more complex example we provide a simple pipeline that [converts CSV files to RDF](https://github.com/lindas-uc/bafu_ubd) using the CSV on the Web specification for describing the mapping.
+
 ## Operations
 
 Obviously you want to convert your own data. To do that, barnard59 provides a bunch of default features in so called operations. To understand how you can add your own steps and pipelines, consult the barnard59 [readme](https://github.com/zazuko/barnard59/blob/master/README.md).
