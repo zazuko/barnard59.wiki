@@ -36,7 +36,7 @@ This pipeline converts a JSON result from the API at http://worldtimeapi.org/api
 
 If you want to automate a pipeline, continue in the [automation](automation) page and learn about running a pipeline in Docker & CI/CD.
 
-For a more complex example we provide a simple pipeline that [converts CSV files to RDF](https://github.com/lindas-uc/bafu_ubd) using the CSV on the Web specification for describing the mapping.
+For a more complex example we provide a simple pipeline that [converts CSV files to RDF](https://github.com/zazuko/bafu-ubd) using the CSV on the Web specification for describing the mapping.
 
 ## Operations
 
