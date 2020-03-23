@@ -60,7 +60,7 @@ The following operators are available.
 
 ### Protocols & Formats
 
-* [Barnard59-formats](https://github.com/zazuko/barnard59-formats): Support for various formats like CSV on the Web, JSON-LD and N-Triples.
+* [barnard59-formats](https://github.com/zazuko/barnard59-formats): Support for various formats like CSV on the Web, JSON-LD and N-Triples.
 * [barnard59-sparql](https://github.com/zazuko/barnard59-sparql): Run SPARQL queries on endpoints that support the SPARQL protocol.
 * [barnard59-tdb](https://github.com/zazuko/barnard59-tdb): SPARQL data processing support using Jena TDB.
 * [barnard59-ftp](https://github.com/zazuko/barnard59-ftp): Interact with data on ftp and sftp servers.
