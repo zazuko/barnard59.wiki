@@ -1,5 +1,3 @@
-# Validation
-
 Operations of a package can be described in a `operations.ttl` file.
 The metadata of the operations can be used to validate a pipeline.
 
