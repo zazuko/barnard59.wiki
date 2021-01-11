@@ -64,7 +64,8 @@ The following code snippet shows how to find the operation for a given `identifi
 
 ```javascript
 const operation = input
-  .in(ns.code.link, identifier)
+  .node(identifier)
+  .in(ns.code.link)
   .in(ns.code.implementedBy)
 ```
 
