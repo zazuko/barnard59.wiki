@@ -30,7 +30,7 @@ The following code snippet shows how to loop over all pipelines, steps of each i
 
 ```javascript
 input
-  .out(ns.rdf.type, ns.p.Pipeline)
+  .has(ns.rdf.type, ns.p.Pipeline)
   .forEach(pipeline => {
     pipeline
       .out(ns.p.steps)
