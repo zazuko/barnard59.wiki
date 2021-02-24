@@ -1,3 +1,4 @@
+# barnard59 primer
 
 barnard59 is the project name for our Linked Data pipelining system. `barnard59` is a toolkit to automate *extract*, *transform* and *load* (ETL) like tasks. Its main focus is on creating [RDF & Linked Data](http://linked-data-training.zazuko.com/), a standardized graph data format by the W3C. `barnard59` has a clear focus on creating RDF out of non-RDF data sources.
 
