@@ -1,5 +1,3 @@
-# barnard59 - Automating pipelines
-
 There is lots of RDF data published as one can see in the [Linked Open Data Cloud Diagram](https://lod-cloud.net/). Unfortunately a lot of this data was a one-time effort by a research project or an individual and is not kept up to date. One of the design goals of barnard59 is to simplify automation so RDF data can be kept up to date with little to no effort, at least as long as the data source stays stable.
 
 Culture-wise it is similar to the [DevOps](https://en.m.wikipedia.org/wiki/DevOps) concept in programming, we simply apply some of the principles for data pipelines and use CI/CD tools for automating delivery of RDF data.
