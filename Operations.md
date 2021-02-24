@@ -1,5 +1,3 @@
-## Operations
-
 Obviously you want to convert your own data. To do that, barnard59 provides a bunch of default features in so called operations. To understand how you can add your own steps and pipelines, consult the barnard59 [readme](https://github.com/zazuko/barnard59/blob/master/README.md).
 
 Technically, operations are just normal JavaScript functions which return [streams](https://nodejs.org/api/stream.html) (sync or async). The special thing about the operations in barnard59 packages is the interface (named arguments) and that they are adapted to the use-case.
