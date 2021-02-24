@@ -20,6 +20,6 @@ barnard59 pipelines are defined as RDF. The package `barnard59` provides the cor
 You can learn more about `barnard59` universe here:
 * [Getting started](https://github.com/zazuko/barnard59/wiki/Getting-started)
 * [Pipeline concept](https://github.com/zazuko/barnard59/wiki/Pipelines)
-* [Pipeline validation](https://github.com/zazuko/barnard59/wiki/Pipelines-validation)
+* [Pipeline validation](https://github.com/zazuko/barnard59/wiki/Validating-pipelines)
 * [Operations](https://github.com/zazuko/barnard59/wiki/Operations)
-* [Docker & GitLab CI](https://github.com/zazuko/barnard59/wiki/Automation)
+* [Docker & GitLab CI](https://github.com/zazuko/barnard59/wiki/Automating-pipelines)
