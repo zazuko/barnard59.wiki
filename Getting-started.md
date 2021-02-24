@@ -1,5 +1,3 @@
-## Getting started
-
 If you are not fluent with Node.js & NPM read more about how to [create a package.json](https://docs.npmjs.com/creating-a-package-json-file) file. Once you understand the basics and created a basic `package.json` file with `npm init`, you can install your first external dependency: `barnard59`. Do this by running:
 
     npm install --save barnard59 barnard59-formats
