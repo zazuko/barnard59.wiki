@@ -1,6 +1,6 @@
 If you are not fluent with Node.js & NPM read more about how to [create a package.json](https://docs.npmjs.com/creating-a-package-json-file) file. Once you understand the basics and created a basic `package.json` file with `npm init`, you can install your first external dependency: `barnard59`. Do this by running:
 
-    npm install --save barnard59 barnard59-formats
+    npm install --save barnard59 barnard59-formats barnard59-http
 
 This will fetch `barnard59`, `barnard59-formats`, and among others `barnard59-core` and `barnard59-base`. This is all we need to run the first example. To get this, copy or download the [fetch-json-to-ntriples](https://github.com/zazuko/barnard59#examples) example from the examples directory in the root directory of your folder where you installed `barnard59`.
 
