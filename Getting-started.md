@@ -6,7 +6,7 @@ This will fetch `barnard59`, `barnard59-formats`, and among others `barnard59-co
 
 In Node.js it is common to add a ["scripts"-field](https://docs.npmjs.com/misc/scripts), add this line to the `scripts` section of your `package.json`:
 
-    "start": "barnard59 run fetch-json-to-ntriples.ttl --format text/turtle --pipeline http://example.org/pipeline/utc"
+    "start": "bin/barnard59.js run fetch-json-to-ntriples.ttl --pipeline http://example.org/pipeline/utc"
 
 If you now type `npm run start`, you should get the following output on your console:
 
