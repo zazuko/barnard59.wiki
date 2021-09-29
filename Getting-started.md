@@ -10,7 +10,7 @@ The fastest way to run it, is with [npx](https://www.npmjs.com/package/npx). Onc
 
 in your console. 
 
-In Node.js it is common to add a ["scripts"-field](https://docs.npmjs.com/misc/scripts), add this line to the `scripts` section of your `package.json`:
+Alternatively you can add a ["scripts"-field](https://docs.npmjs.com/misc/scripts) and copy this line to the `scripts` section of your `package.json`:
 
     "start": "barnard59 run fetch-json-to-ntriples.ttl --pipeline http://example.org/pipeline/utc"
 
