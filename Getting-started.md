@@ -4,6 +4,12 @@ If you are not fluent with Node.js & NPM read more about how to [create a packag
 
 This will fetch `barnard59`, `barnard59-formats`, and among others `barnard59-core` and `barnard59-base`. This is all we need to run the first example. To get this, copy or download the [fetch-json-to-ntriples](https://github.com/zazuko/barnard59#examples) example from the examples directory in the root directory of your folder where you installed `barnard59`.
 
+The fastest way to run it, is with [npx](https://www.npmjs.com/package/npx). Once you installed it, you can run the example by typing
+
+    npx barnard59 run fetch-json-to-ntriples.ttl --pipeline http://example.org/pipeline/utc
+
+in your console. 
+
 In Node.js it is common to add a ["scripts"-field](https://docs.npmjs.com/misc/scripts), add this line to the `scripts` section of your `package.json`:
 
     "start": "barnard59 run fetch-json-to-ntriples.ttl --pipeline http://example.org/pipeline/utc"
