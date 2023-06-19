@@ -18,4 +18,6 @@ For a hypothetical package `barnard59-foobar`
    git fetch foobar
    git merge foobar/master --allow-unrelated-histories
    ```
-5. Push
+5. Push+merge
+6. Transfer open issues
+7. Archive original repo
