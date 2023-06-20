@@ -6,7 +6,7 @@ For a hypothetical package `barnard59-foobar`
 2. Fresh-clone the original repository (assuming `/path/to/barnard59-foobar`)
 2. Use it to rewrite history by moving all sources to `package/foobar` and renaming tags
    ```
-   git filter-repo --to-subdirectory-filter packages/foobar --tag-rename v:barnard59-foobar@
+   git filter-repo --to-subdirectory-filter packages/foobar --tag-rename v:barnard59-foobar@ --force
    ```
 3. Remove unwanted files. At least `.git`, `yarn.lock/package-lock.json`
 3. Adjust `package.json`. Typically all it takes is to remove some dev dependencies and shared config (`lint-staged`, etc)
