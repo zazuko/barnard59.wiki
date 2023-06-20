@@ -9,7 +9,7 @@ For a hypothetical package `barnard59-foobar`
    git filter-repo --to-subdirectory-filter packages/foobar --tag-rename v:barnard59-foobar@ --force
    ```
 3. Remove unwanted files. At least `.git`, `yarn.lock/package-lock.json`
-3. Adjust `package.json`. Typically all it takes is to remove some dev dependencies and shared config (`lint-staged`, etc)
+3. Adjust `package.json`. Typically all it takes is to remove some dev dependencies and shared config (`lint-staged`, etc), and correct metadata
 3. Commit
 4. Merge into a branch of barnard59
    ```
