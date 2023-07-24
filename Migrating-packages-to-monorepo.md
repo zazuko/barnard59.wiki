@@ -16,6 +16,7 @@ For a hypothetical package `barnard59-foobar`
    git checkout -b migrate-foobar
    git remote add foobar /path/to/barnard59-foobar
    git fetch foobar
+   git checkout master
    git merge foobar/master --allow-unrelated-histories
    ```
 5. Push+merge
