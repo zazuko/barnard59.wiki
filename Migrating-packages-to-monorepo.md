@@ -17,8 +17,14 @@ For a hypothetical package `barnard59-foobar`
    git remote add foobar /path/to/barnard59-foobar
    git fetch foobar
    git merge foobar/master --allow-unrelated-histories
+   npm i
    ```
-5. Push+merge
+4. `npm run lint -- --fix`
+4. Ensure `npm run test` succeeds
+4. Add package to [test matrix](https://github.com/zazuko/barnard59/blob/master/.github/workflows/ci.yaml#L11)
+4. Add package to README
+5. `git push --follow-tags`
+5. Create PR
 6. Transfer open issues
 6. Change the README to link to monorepo
 7. Archive original repo
