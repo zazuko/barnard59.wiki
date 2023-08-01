@@ -20,4 +20,5 @@ For a hypothetical package `barnard59-foobar`
    ```
 5. Push+merge
 6. Transfer open issues
+6. Change the README to link to monorepo
 7. Archive original repo
